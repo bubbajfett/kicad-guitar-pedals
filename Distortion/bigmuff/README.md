@@ -2,10 +2,8 @@
 
 Distortion pedal, loosely based on BMP
 
-Two PCB layouts now, one is for unclear version of BMP, and the
-other based on the ramshead version.   Both sound pretty
-much the same to me.   The
-ramshead version uses different potentiometer form-factor (RK09).  
+This version is for unclear version of BMP, based on comparision
+of the capacitor values in 
 
 Both are verified.
 

@@ -43,7 +43,7 @@ now on the pedalboard.
 | Distortion/900fuzz | [900fuzz](./Distortion/900fuzz/900fuzz.pdf) | Y |
 | Distortion/acapulcogold | [acapulcogold](./Distortion/acapulcogold/acapulcogold.pdf) | Y |
 | Distortion/bigmuff | [bigmuff](./Distortion/bigmuff/bigmuff.pdf) | Y | 
-| Distortion/bigmuff/bmp-ramshead  | --- | Y |
+| Distortion/bigmuff-ramshead  | [bigmuff-ramshead](./Distortion/bigmuff-ramshead/bigmuff-ramshead.pdf) | Y |
 | Distortion/blackdarling | --- | Y |
 | Distortion/brutalistjr | [brutalist jr](./Distortion/brutalistjr/brutalistjr.pdf) | Y |
 | Distortion/bmp2 | [BMP2](./Distortion/bmp2/bmp2.pdf) | Y |
@@ -65,11 +65,12 @@ now on the pedalboard.
 | Overdrive/badmonkey | [badmonkey](./Overdrive/badmonkey/badmonkey.pdf) | Y |
 | Overdrive/bsiab |  [bsiab](./Overdrive/bsiab/bsiab.pdf) | Y |
 | Overdrive/beod |  [beod](./Overdrive/beod/beod.pdf) | Y |
-| Overdrive/drboogie | ... | Y |
+| Overdrive/drboogie | [drboogie](./Overdrive/drboogie/drboogie.pdf) | Y |
 | Overdrive/ecstacy | [ecstacy](./Overdrive/ecstacy/ecstacy.pdf) | Y | 
 | Overdrive/fatdrive | [fatdrive](./Overdrive/fatdrive/fatdrive.pdf)| Y |
 | Overdrive/KoT | [KoT](./Overdrive/KoT/KoT.pdf) | Y | 
 | Overdrive/ocd | [ocd](./Overdrive/ocd/ocd.pdf) | Y |
+| Overdrive/paisley | [paisley](./Overdrive/paisley/paisley.pdf) | Y |
 | Overdrive/revv-g4 | [revv-g4](./Overdrive/revv-g4/revv-g4.pdf) | Y |
 | Overdrive/SFTii | [sftii](./Overdrive/SFTii/SFTii.pdf) | Y | 
 | Overdrive/timmy  | [timmy](./Overdrive/timmy/timmy.pdf) | Y |
@@ -82,7 +83,6 @@ now on the pedalboard.
 PCB builds in progress are
 
 *   Barbershop (redo)
-*   paisley
 *   plexidrive
 *   Klon
 
