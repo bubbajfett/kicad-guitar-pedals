@@ -44,6 +44,7 @@ now on the pedalboard.
 | Distortion/acapulcogold | [acapulcogold](./Distortion/acapulcogold/acapulcogold.pdf) | Y |
 | Distortion/bigmuff | [bigmuff](./Distortion/bigmuff/bigmuff.pdf) | Y | 
 | Distortion/bigmuff-ramshead  | [bigmuff-ramshead](./Distortion/bigmuff-ramshead/bigmuff-ramshead.pdf) | Y |
+| Distortion/bigmuff-triangle | [bigmuff-triangle](./Distortion/bigmuff-triangle/bigmuff-triangle.pdf) | N |
 | Distortion/blackdarling | --- | Y |
 | Distortion/brutalistjr | [brutalist jr](./Distortion/brutalistjr/brutalistjr.pdf) | Y |
 | Distortion/bmp2 | [BMP2](./Distortion/bmp2/bmp2.pdf) | Y |

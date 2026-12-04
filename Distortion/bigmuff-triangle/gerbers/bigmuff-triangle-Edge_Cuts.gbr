@@ -1,0 +1,26 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,7.0.11+dfsg-1build4*%
+%TF.CreationDate,2026-11-29T22:08:45-05:00*%
+%TF.ProjectId,bigmuff-triangle,6269676d-7566-4662-9d74-7269616e676c,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 7.0.11+dfsg-1build4) date 2026-11-29 22:08:45*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.100000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X99822000Y-92456000D02*
+X100076000Y-50038000D01*
+X154178000Y-50038000D02*
+X154432000Y-92202000D01*
+X100076000Y-50038000D02*
+X154178000Y-50038000D01*
+X154432000Y-92202000D02*
+X99822000Y-92456000D01*
+M02*
