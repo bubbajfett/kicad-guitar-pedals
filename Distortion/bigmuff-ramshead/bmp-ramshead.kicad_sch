@@ -838,6 +838,11 @@
     (effects (font (size 1.27 1.27)) (justify left bottom))
     (uuid 0279b304-63e5-491e-88cf-6036591a5296)
   )
+  (text "Russian big muff pi has same basic schematic, diff values:\n	C1, C3, C4, C7, C12, C13 -> 100n \n    C5 ->  47n\n    R20 -> 10K\n    R5, R6, R11 -> 390R\n 	R7, R12 ->  10K\n    R16 -> 20K \n    R17 -> 22K\n\n"
+    (at 33.02 53.34 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid fe91fb19-2660-4186-af97-dc172419b738)
+  )
 
   (global_label "OUT" (shape input) (at 224.79 44.45 180)
     (effects (font (size 1.27 1.27)) (justify right))
