@@ -2,9 +2,11 @@
 
 Current count of pedals in this repo is something like 40.    Not doing too many more, though I have a FV-1 and a Daisy seed one I'm working on longer term, as well as clearing out the box of shame.  I have been stymied on a number of recent pedal builds testing out of box due to the rig I was using having some kind of bad wires, causing huge amounts of hum.    I reworked the testing rig and have now verified about 6 or 7 more in last week.
 
-Anyway, the requirements here are KICAD 7 or later.     Each subdir has a gerbers directory, which has the final set of gerbers used.    
+Since Linux Mint 27 is jumping to KICAD 9, some of  these projects will probably be done using KICAD 9.    Will adjust the table to indicate.    As some point, all projects may be
+swept to KICAD 9.
 
-The latest change is to add a PDF in the root of each pedal directory, which has the readme, the schematic as an image, and the front and back layout of the PCB (F.Cu+F.Silkscreen, B.Cu+F.Silkscreen). Also a BOM of the parts is included.    This was all done scripted using kicad-cli  in a VM (Fedora 44, Kicad 10 !!!) as the Kicad 7 versions of this did not work very well.   I will add pics of the real tested boards as an addendum to these.    This change was a result of some feedback I recieved about the lack of clarity of what is in this repo.
+As of now, the requirements here are KICAD 7 or later.     Each subdir has a gerbers directory, which has the final set of gerbers used.
+
 
 These pedals have been a learning exercise for me in KiCad. Any guitar pedal PCB published here has been built and tested. In some cases, more than two versions of boards have been created.   The worst case was 5 versions.
 
@@ -83,16 +85,19 @@ now on the pedalboard.
 
 PCB builds in progress are
 
-*   Barbershop (redo)
-*   plexidrive
-*   Klon
-
+*   bluesdriver  (done and verified...)
+*   plexidrive  (done and verified...)
 *   phase45
+*   Barbershop (redo)
+*   Klon  (sadly not working... :-( )
+
 *   g2
-*   bluesdriver
 *   katzenkonig
 *   sabbracadabra
 *   tubescreamer
+*   rub-a-dub deluxe
+
+
 
 And 4 are stuck in the box of shame 
 *   zombiechorus (9 months non-working...)
