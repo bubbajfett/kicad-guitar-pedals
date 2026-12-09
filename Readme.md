@@ -74,6 +74,7 @@ now on the pedalboard.
 | Overdrive/KoT | [KoT](./Overdrive/KoT/KoT.pdf) | Y | 
 | Overdrive/ocd | [ocd](./Overdrive/ocd/ocd.pdf) | Y |
 | Overdrive/paisley | [paisley](./Overdrive/paisley/paisley.pdf) | Y |
+| Overdrive/plexidrive | [plexidrive](./Overdrive/plexidrive/plexidrive.pdf) | Y |
 | Overdrive/revv-g4 | [revv-g4](./Overdrive/revv-g4/revv-g4.pdf) | Y |
 | Overdrive/SFTii | [sftii](./Overdrive/SFTii/SFTii.pdf) | Y | 
 | Overdrive/timmy  | [timmy](./Overdrive/timmy/timmy.pdf) | Y |
