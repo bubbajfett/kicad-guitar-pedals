@@ -87,7 +87,6 @@ now on the pedalboard.
 PCB builds in progress are
 
 *   bluesdriver  (done and verified...)
-*   plexidrive  (done and verified...)
 *   phase45
 *   Barbershop (redo)
 *   Klon  (sadly not working... :-( )
