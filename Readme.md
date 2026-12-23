@@ -94,11 +94,11 @@ PCB builds in progress are
 *   sabbracadabra
 *   tubescreamer
 *   rub-a-dub deluxe
-*   phase45  (redo)
+*   phase45  (redo --- schematic issue)
+*   Klon  (redo --- two schematic issues, 1 build issue)
 
 
-And 5 are stuck in the box of shame 
-*   Klon  (sadly not working... :-( )
+And 4 are stuck in the box of shame 
 *   zombiechorus (9 months non-working...)
 *   causalty4 phaser  (ugggh ... so close)
 *   box of metal      
@@ -107,7 +107,8 @@ And 5 are stuck in the box of shame
 
 
 
-All the above subprojects have a gerbers/ subdir with the last gerber file I generated. Using OshPark and JLCPCB for pcb generation.   
+All the above subprojects have a gerbers/ subdir with the last gerber file I generated. 
+Using OshPark and JLCPCB for pcb generation.   
 Most were done with manual placement of the elements on the PCB, and then using freerouting to autoroute the traces.
 
 License is the general Creative Commons.     Have fun!
